@@ -1,0 +1,24 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+backend/*.db
+backend/backups/
+backend/storage/audio/
+backend/storage/previews/
+backend/storage/models/kokoro-v1.0.onnx
+backend/storage/models/voices-v1.0.bin
+backend/storage/models/mithi-v1-edge/
+backend/storage/models/pocket-tts-hindi/
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Env
+.env
+backend/.env
+frontend/.env.local
